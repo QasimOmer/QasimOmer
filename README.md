@@ -2,8 +2,8 @@
 <h3 align="center">Full-Stack Developer & QA Engineer · Full-stack web apps and the tests that keep them reliable</h3>
 
 <p align="center">
-  <a href="https://qasim-omer.vercel.app"><img src="badges/portfolio.svg" alt="Portfolio" /></a>
-  <a href="https://qasim-omer.vercel.app/resume/"><img src="badges/resume.svg" alt="Résumé" /></a>
+  <a href="https://mqasimomer.com"><img src="badges/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://mqasimomer.com/resume/"><img src="badges/resume.svg" alt="Résumé" /></a>
   <a href="https://linkedin.com/in/mqasimomer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/not_mqasimomer"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://stackoverflow.com/users/22263937"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" /></a>
@@ -15,7 +15,7 @@
 
 ## 💫 About Me
 
-I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer in Lahore, Pakistan, currently IT Operations and Web Executive at **EchoNet Services**. I build web applications end to end and write the automated tests that keep them reliable in production — one engineer owning the code *and* its quality. **100+ projects shipped**; case studies at **[qasim-omer.vercel.app](https://qasim-omer.vercel.app)**.
+I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer in Lahore, Pakistan, currently IT Operations and Web Executive at **EchoNet Services**. I build web applications end to end and write the automated tests that keep them reliable in production — one engineer owning the code *and* its quality. **100+ projects shipped**; case studies at **[mqasimomer.com](https://mqasimomer.com)**.
 
 - 🔭 **Building full-stack web applications** with Python (Django, FastAPI), React, Node.js and Ruby on Rails
 - 🧪 **Test automation:** Playwright and Cypress end-to-end suites, PyTest and Jest unit/API tests, CI/CD test gates
@@ -72,12 +72,12 @@ I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer in Lahore, Pak
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Techly**](https://techly.my) | AI website assistant that answers questions about a business only from its own content, with sources and live human takeover. [Case study](https://qasim-omer.vercel.app/work/techly/) · [Live](https://techly.my) | Python / FastAPI / RAG |
+| [**Techly**](https://techly.my) | AI website assistant that answers questions about a business only from its own content, with sources and live human takeover. [Case study](https://mqasimomer.com/work/techly/) · [Live](https://techly.my) | Python / FastAPI / RAG |
 | [**HRMS Align**](https://hrmsalign.com) | Multi-tenant HR platform for attendance, leave and payroll, with each company's data isolated in PostgreSQL. Co-developed. [Live](https://hrmsalign.com) | Next.js / NestJS / PostgreSQL |
-| [**SEO Workbench**](https://github.com/QasimOmer/seo-workbench) | Multi-step SEO workflow workbench from keyword research to verified article export. [Case study](https://qasim-omer.vercel.app/work/seo-workbench/) | React / Node.js |
+| [**SEO Workbench**](https://github.com/QasimOmer/seo-workbench) | Multi-step SEO workflow workbench from keyword research to verified article export. [Case study](https://mqasimomer.com/work/seo-workbench/) | React / Node.js |
 | [**MEDITRON**](https://github.com/QasimOmer/meditron-medical-app) | AI-powered healthcare platform for disease prediction, medical imaging analysis, and health management. | TypeScript |
 
-More client work — legal intake platforms for US law firms, a UAE tour-booking engine, Dubai real estate and multi-marketplace e-commerce portals — is in the **[portfolio case studies](https://qasim-omer.vercel.app/work/)**.
+More client work — legal intake platforms for US law firms, a UAE tour-booking engine, Dubai real estate and multi-marketplace e-commerce portals — is in the **[portfolio case studies](https://mqasimomer.com/work/)**.
 
 ---
 
@@ -91,7 +91,7 @@ More client work — legal intake platforms for US law firms, a UAE tour-booking
 
 ## 📫 Let's Connect
 
-Open to **full-stack development and QA automation roles** (remote or Lahore), plus Shopify, Webflow and WordPress builds. Reach me at **[mqasimomer@gmail.com](mailto:mqasimomer@gmail.com)** or on [LinkedIn](https://linkedin.com/in/mqasimomer) · [Portfolio](https://qasim-omer.vercel.app) · [Résumé](https://qasim-omer.vercel.app/resume/)
+Open to **full-stack development and QA automation roles** (remote or Lahore), plus Shopify, Webflow and WordPress builds. Reach me at **[mqasimomer@gmail.com](mailto:mqasimomer@gmail.com)** or on [LinkedIn](https://linkedin.com/in/mqasimomer) · [Portfolio](https://mqasimomer.com) · [Résumé](https://mqasimomer.com/resume/)
 
 <p align="center">
   <a href="https://buymeacoffee.com/mqasimomer"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" /></a>
