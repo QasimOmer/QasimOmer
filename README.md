@@ -5,9 +5,7 @@
   <a href="https://qasim-omer.vercel.app"><img src="https://img.shields.io/badge/Portfolio-121412?style=for-the-badge&logo=googlechrome&logoColor=FFD43B" /></a>
   <a href="https://qasim-omer.vercel.app/resume/"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-FFD43B?style=for-the-badge&logo=readthedocs&logoColor=121412" /></a>
   <a href="https://linkedin.com/in/mqasimomer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/not_mqasimomer"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://stackoverflow.com/users/22263937"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" /></a>
-  <a href="https://behance.net/mqasimomer"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" /></a>
   <a href="https://instagram.com/xz.qasim"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://facebook.com/mohammad.qasimomer"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 </p>
@@ -73,7 +71,7 @@ I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer in Lahore, Pak
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Techly**](https://techly.my) | AI website assistant that answers only from a site's own content, with citations and live human takeover. [Case study](https://qasim-omer.vercel.app/work/techly/) · [Live](https://techly.my) | Python / FastAPI / RAG |
+| [**Techly**](https://techly.my) | AI website assistant that answers questions about a business only from its own content, with sources and live human takeover. [Case study](https://qasim-omer.vercel.app/work/techly/) · [Live](https://techly.my) | Python / FastAPI / RAG |
 | [**HRMS Align**](https://hrmsalign.com) | Multi-tenant HR platform for attendance, leave and payroll, with each company's data isolated in PostgreSQL. Co-developed. [Live](https://hrmsalign.com) | Next.js / NestJS / PostgreSQL |
 | [**SEO Workbench**](https://github.com/QasimOmer/seo-workbench) | Multi-step SEO workflow workbench from keyword research to verified article export. [Case study](https://qasim-omer.vercel.app/work/seo-workbench/) | React / Node.js |
 | [**MEDITRON**](https://github.com/QasimOmer/meditron-medical-app) | AI-powered healthcare platform for disease prediction, medical imaging analysis, and health management. | TypeScript |
@@ -84,10 +82,6 @@ More client work — legal intake platforms for US law firms, a UAE tour-booking
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=QasimOmer&theme=merko&show_icons=true&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QasimOmer&theme=merko&layout=compact&hide_border=true" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=QasimOmer&theme=merko&hide_border=true" />
 </p>
@@ -102,6 +96,3 @@ Open to **full-stack development and QA automation roles** (remote or Lahore), p
   <a href="https://buymeacoffee.com/mqasimomer"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" /></a>
 </p>
 
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=QasimOmer&icon=0&color=0" />
-</p>
