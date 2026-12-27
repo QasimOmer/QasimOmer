@@ -2,8 +2,8 @@
 <h3 align="center">Full-Stack Developer & QA Engineer · Full-stack web apps and the tests that keep them reliable</h3>
 
 <p align="center">
-  <a href="https://qasim-omer.vercel.app"><img src="https://img.shields.io/badge/Portfolio-121412?style=for-the-badge&logo=googlechrome&logoColor=FFD43B" /></a>
-  <a href="https://qasim-omer.vercel.app/resume/"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-FFD43B?style=for-the-badge&logo=readthedocs&logoColor=121412" /></a>
+  <a href="https://qasim-omer.vercel.app"><img src="badges/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://qasim-omer.vercel.app/resume/"><img src="badges/resume.svg" alt="Résumé" /></a>
   <a href="https://linkedin.com/in/mqasimomer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://stackoverflow.com/users/22263937"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" /></a>
   <a href="https://instagram.com/xz.qasim"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -44,7 +44,7 @@ I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer in Lahore, Pak
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
-![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![PyTest](badges/pytest.svg)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
@@ -54,12 +54,12 @@ I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer in Lahore, Pak
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-95BF47?style=flat&logo=shopify&logoColor=white)
 ![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat&logo=webflow&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor_Pro-92003B?style=flat&logo=elementor&logoColor=white)
+![Elementor](badges/elementor.svg)
 
 **Hosting & Tools**
 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![WP Engine](https://img.shields.io/badge/WP_Engine-0ECAD4?style=flat&logo=wpengine&logoColor=white)
+![WP Engine](badges/wpengine.svg)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
