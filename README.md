@@ -16,7 +16,7 @@
 
 ## 💫 About Me
 
-I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer at **Hazen Technologies** in Lahore, Pakistan. I build web applications end to end and write the automated tests that keep them reliable in production — one engineer owning the code *and* its quality. **100+ projects shipped**; case studies at **[qasim-omer.vercel.app](https://qasim-omer.vercel.app)**.
+I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer in Lahore, Pakistan, currently IT Operations and Web Executive at **EchoNet Services**. I build web applications end to end and write the automated tests that keep them reliable in production — one engineer owning the code *and* its quality. **100+ projects shipped**; case studies at **[qasim-omer.vercel.app](https://qasim-omer.vercel.app)**.
 
 - 🔭 **Building full-stack web applications** with Python (Django, FastAPI), React, Node.js and Ruby on Rails
 - 🧪 **Test automation:** Playwright and Cypress end-to-end suites, PyTest and Jest unit/API tests, CI/CD test gates
@@ -73,7 +73,8 @@ I'm **Muhammad Qasim Omer**, a Full-Stack Developer & QA Engineer at **Hazen Tec
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Hi Bot**](https://github.com/QasimOmer/answerweave-ai) | AI website assistant that answers only from a site's own content, with citations and live human takeover. [Case study](https://qasim-omer.vercel.app/work/answerweave-ai/) · [Live](https://answerweave-ai.vercel.app) | Python / FastAPI / RAG |
+| [**Techly**](https://techly.my) | AI website assistant that answers only from a site's own content, with citations and live human takeover. [Case study](https://qasim-omer.vercel.app/work/techly/) · [Live](https://techly.my) | Python / FastAPI / RAG |
+| [**HRMS Align**](https://hrmsalign.com) | Multi-tenant HR platform for attendance, leave and payroll, with each company's data isolated in PostgreSQL. Co-developed. [Live](https://hrmsalign.com) | Next.js / NestJS / PostgreSQL |
 | [**SEO Workbench**](https://github.com/QasimOmer/seo-workbench) | Multi-step SEO workflow workbench from keyword research to verified article export. [Case study](https://qasim-omer.vercel.app/work/seo-workbench/) | React / Node.js |
 | [**MEDITRON**](https://github.com/QasimOmer/meditron-medical-app) | AI-powered healthcare platform for disease prediction, medical imaging analysis, and health management. | TypeScript |
 
